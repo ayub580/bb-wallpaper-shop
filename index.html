@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BB Wallpaper Shop</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #141822;
+      --surface-2: #1c2230;
+      --border: #273043;
+      --text: #eef2f8;
+      --muted: #98a4bc;
+      --accent: #6aa7ff;
+      --accent-hover: #8bbaff;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(11, 13, 18, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .count-badge {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    input[type="search"] {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      width: 230px;
+      outline: none;
+    }
+
+    input[type="search"]:focus {
+      border-color: var(--accent);
+    }
+
+    .categories {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cat-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .cat-btn:hover { color: var(--text); border-color: var(--accent); }
+    .cat-btn.active {
+      background: var(--accent);
+      color: #08101c;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .thumb-wrap img {
+      transform: scale(1.03);
+    }
+
+    .card-body {
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .dl-mini {
+      flex-shrink: 0;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .dl-mini:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 72px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    .empty-state h2 {
+      color: var(--text);
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .empty-state code {
+      background: var(--surface-2);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: var(--accent);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 7, 11, 0.92);
+      display: none;
+      flex-direction: column;
+      padding: 18px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .lb-info h2 { font-size: 1.05rem; }
+    .lb-info p { font-size: 0.85rem; color: var(--muted); }
+
+    .lb-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn:hover { border-color: var(--accent); }
+    .btn.primary {
+      background: var(--accent);
+      color: #08101c;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .btn.primary:hover { background: var(--accent-hover); }
+
+    .lb-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+      position: relative;
+    }
+
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(20, 24, 34, 0.8);
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .nav-btn:hover { border-color: var(--accent); }
+    .nav-prev { left: 10px; }
+    .nav-next { right: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>BB Wallpaper Shop</h1>
+        <span class="count-badge" id="countBadge">Loading...</span>
+      </div>
+      <div class="controls">
+        <input type="search" id="searchInput" placeholder="Search wallpapers..." aria-label="Search wallpapers" />
+        <a class="btn" href="https://github.com/ayub580/bb-wallpaper-shop" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+    <div class="categories" id="categoriesBar"></div>
+  </header>
+
+  <main>
+    <div id="galleryContainer"></div>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <div class="lb-info">
+        <h2 id="lbTitle"></h2>
+        <p id="lbMeta"></p>
+      </div>
+      <div class="lb-actions">
+        <a class="btn primary" id="lbDownload" download>Download Full Res</a>
+        <a class="btn" id="lbOpenRaw" target="_blank" rel="noopener">Open Full Image</a>
+        <button class="btn" id="lbClose" type="button">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="lb-stage">
+      <button class="nav-btn nav-prev" id="lbPrev" type="button" aria-label="Previous">&#8249;</button>
+      <img id="lbImage" alt="" />
+      <button class="nav-btn nav-next" id="lbNext" type="button" aria-label="Next">&#8250;</button>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      wallpapers: [],
+      filtered: [],
+      activeCategory: "All",
+      search: "",
+      currentIndex: -1,
+    };
+
+    const countBadge = document.getElementById("countBadge");
+    const categoriesBar = document.getElementById("categoriesBar");
+    const galleryContainer = document.getElementById("galleryContainer");
+    const searchInput = document.getElementById("searchInput");
+
+    const lightbox = document.getElementById("lightbox");
+    const lbImage = document.getElementById("lbImage");
+    const lbTitle = document.getElementById("lbTitle");
+    const lbMeta = document.getElementById("lbMeta");
+    const lbDownload = document.getElementById("lbDownload");
+    const lbOpenRaw = document.getElementById("lbOpenRaw");
+
+    function encodePath(path) {
+      return path.split("/").map(encodeURIComponent).join("/");
+    }
+
+    function renderCategories(categories) {
+      const all = ["All", ...categories];
+      categoriesBar.innerHTML = "";
+      if (categories.length <= 1) return;
+      for (const cat of all) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-btn${state.activeCategory === cat ? " active" : ""}`;
+        btn.textContent = cat;
+        btn.addEventListener("click", () => {
+          state.activeCategory = cat;
+          renderCategories(categories);
+          applyFilters();
+        });
+        categoriesBar.appendChild(btn);
+      }
+    }
+
+    function applyFilters() {
+      const q = state.search.trim().toLowerCase();
+      state.filtered = state.wallpapers.filter((item) => {
+        const catOk = state.activeCategory === "All" || item.category === state.activeCategory;
+        const qOk =
+          !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.filename.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const total = state.wallpapers.length;
+      const shown = state.filtered.length;
+      countBadge.textContent =
+        total === shown ? `${total} wallpaper${total === 1 ? "" : "s"}` : `${shown} of ${total}`;
+
+      if (!state.filtered.length) {
+        galleryContainer.innerHTML = total === 0
+          ? `<div class="empty-state">
+               <h2>No wallpapers yet</h2>
+               <p>Upload images to the <code>wallpapers/</code> folder in your GitHub repo and fast previews will appear here automatically.</p>
+             </div>`
+          : `<div class="empty-state">
+               <h2>No matching wallpapers</h2>
+               <p>Try clearing your search or switching categories.</p>
+             </div>`;
+        return;
+      }
+
+      const grid = document.createElement("div");
+      grid.className = "grid";
+
+      state.filtered.forEach((item, index) => {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.addEventListener("click", (e) => {
+          if (e.target.closest("a")) return;
+          openLightbox(index);
+        });
+
+        const dims = item.width && item.height ? `${item.width}×${item.height}` : item.format;
+        const previewUrl = encodePath(item.preview);
+        const fullUrl = encodePath(item.path);
+
+        card.innerHTML = `
+          <div class="thumb-wrap">
+            <img src="${previewUrl}" alt="${escapeHtml(item.name)}" loading="lazy" decoding="async" />
+          </div>
+          <div class="card-body">
+            <div style="min-width:0">
+              <div class="card-title">${escapeHtml(item.name)}</div>
+              <div class="card-meta">${escapeHtml(item.category)} • ${dims} • ${item.size_human}</div>
+            </div>
+            <a class="dl-mini" href="${fullUrl}" download="${escapeHtml(item.filename)}">Download</a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      galleryContainer.innerHTML = "";
+      galleryContainer.appendChild(grid);
+    }
+
+    function openLightbox(index) {
+      if (index < 0 || index >= state.filtered.length) return;
+      state.currentIndex = index;
+      const item = state.filtered[index];
+      const previewUrl = encodePath(item.preview);
+      const fullUrl = encodePath(item.path);
+      const dims = item.width && item.height ? `${item.width}×${item.height} • ` : "";
+
+      lbTitle.textContent = item.name;
+      lbMeta.textContent = `${item.category} • ${dims}${item.size_human} • ${item.format} (loading full resolution...)`;
+      lbDownload.href = fullUrl;
+      lbDownload.download = item.filename;
+      lbOpenRaw.href = fullUrl;
+
+      // Show instant thumbnail first, then swap seamlessly to full resolution
+      lbImage.src = previewUrl;
+      lbImage.alt = item.name;
+      lightbox.classList.add("open");
+
+      const fullImg = new Image();
+      fullImg.onload = () => {
+        if (state.currentIndex === index) {
+          lbImage.src = fullUrl;
+          lbMeta.textContent = `${item.category} • ${dims}${item.size_human} • ${item.format}`;
+        }
+      };
+      fullImg.src = fullUrl;
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      state.currentIndex = -1;
+    }
+
+    function stepLightbox(delta) {
+      if (!state.filtered.length || state.currentIndex < 0) return;
+      const next = (state.currentIndex + delta + state.filtered.length) % state.filtered.length;
+      openLightbox(next);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      applyFilters();
+    });
+
+    document.getElementById("lbClose").addEventListener("click", closeLightbox);
+    document.getElementById("lbPrev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lbNext").addEventListener("click", () => stepLightbox(1));
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox || e.target.classList.contains("lb-stage")) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    fetch("wallpapers.json", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => {
+        state.wallpapers = data.wallpapers || [];
+        renderCategories(data.categories || []);
+        applyFilters();
+      })
+      .catch(() => {
+        countBadge.textContent = "Error";
+        galleryContainer.innerHTML = `<div class="empty-state"><h2>Could not load wallpapers.json</h2></div>`;
+      });
+  </script>
+</body>
+</html>
