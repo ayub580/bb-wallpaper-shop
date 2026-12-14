@@ -26,7 +26,7 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
 ## Gallery
 
 <!-- WALLPAPER_GALLERY_START -->
-**41 wallpapers** — click any preview to open or download the full-resolution image.
+**45 wallpapers** — click any preview to open or download the full-resolution image.
 
 <table>
   <tr>
@@ -99,6 +99,16 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <a href="wallpapers/cat%5C.jpg">Full Res (JPG)</a>
     </td>
     <td align="center" valign="top" width="33%">
+      <a href="wallpapers/Cursed%20Venom%20Apple%20Carton.png">
+        <img src="previews/Cursed%20Venom%20Apple%20Carton.webp" alt="Cursed Venom Apple Carton" width="260" loading="lazy" />
+      </a><br />
+      <strong>Cursed Venom Apple Carton</strong><br />
+      <sub>General • 1448×1086 • 1.41 MB</sub><br />
+      <a href="wallpapers/Cursed%20Venom%20Apple%20Carton.png">Full Res (PNG)</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
       <a href="wallpapers/death%20dear.jpg">
         <img src="previews/death%20dear.webp" alt="death dear" width="260" loading="lazy" />
       </a><br />
@@ -106,8 +116,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 201.7 KB</sub><br />
       <a href="wallpapers/death%20dear.jpg">Full Res (JPG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/death.jpg">
         <img src="previews/death.webp" alt="death" width="260" loading="lazy" />
@@ -124,6 +132,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 234.6 KB</sub><br />
       <a href="wallpapers/fire%20head.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Flaming%20Wi%E2%80%91Fi%20Dinosaur%20Run.png">
         <img src="previews/Flaming%20Wi%E2%80%91Fi%20Dinosaur%20Run.webp" alt="Flaming Wi‑Fi Dinosaur Run" width="260" loading="lazy" />
@@ -132,8 +142,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1672×941 • 499.7 KB</sub><br />
       <a href="wallpapers/Flaming%20Wi%E2%80%91Fi%20Dinosaur%20Run.png">Full Res (PNG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/food%20zilla.jpg">
         <img src="previews/food%20zilla.webp" alt="food zilla" width="260" loading="lazy" />
@@ -150,6 +158,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 292.1 KB</sub><br />
       <a href="wallpapers/gasmask.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/good%20matches.jpg">
         <img src="previews/good%20matches.webp" alt="good matches" width="260" loading="lazy" />
@@ -158,8 +168,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 127.0 KB</sub><br />
       <a href="wallpapers/good%20matches.jpg">Full Res (JPG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Gothic%20Chibi%20Demon%20Wallpaper.png">
         <img src="previews/Gothic%20Chibi%20Demon%20Wallpaper.webp" alt="Gothic Chibi Demon Wallpaper" width="260" loading="lazy" />
@@ -176,6 +184,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 403.9 KB</sub><br />
       <a href="wallpapers/grub%20hala.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/hollow.jpg">
         <img src="previews/hollow.webp" alt="hollow" width="260" loading="lazy" />
@@ -184,8 +194,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 524.5 KB</sub><br />
       <a href="wallpapers/hollow.jpg">Full Res (JPG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Hooded%20Gunner%20vs.%20Molten%20Skull.png">
         <img src="previews/Hooded%20Gunner%20vs.%20Molten%20Skull.webp" alt="Hooded Gunner vs. Molten Skull" width="260" loading="lazy" />
@@ -202,6 +210,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 342.1 KB</sub><br />
       <a href="wallpapers/japanes%20house.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/jurachi.jpg">
         <img src="previews/jurachi.webp" alt="jurachi" width="260" loading="lazy" />
@@ -210,8 +220,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 439.0 KB</sub><br />
       <a href="wallpapers/jurachi.jpg">Full Res (JPG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/love.jpg">
         <img src="previews/love.webp" alt="love" width="260" loading="lazy" />
@@ -220,6 +228,16 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 238.9 KB</sub><br />
       <a href="wallpapers/love.jpg">Full Res (JPG)</a>
     </td>
+    <td align="center" valign="top" width="33%">
+      <a href="wallpapers/Mechanical%20Sanctuary%20Companions.png">
+        <img src="previews/Mechanical%20Sanctuary%20Companions.webp" alt="Mechanical Sanctuary Companions" width="260" loading="lazy" />
+      </a><br />
+      <strong>Mechanical Sanctuary Companions</strong><br />
+      <sub>General • 1672×941 • 2.07 MB</sub><br />
+      <a href="wallpapers/Mechanical%20Sanctuary%20Companions.png">Full Res (PNG)</a>
+    </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/mimi.jpg">
         <img src="previews/mimi.webp" alt="mimi" width="260" loading="lazy" />
@@ -236,8 +254,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1672×941 • 777.8 KB</sub><br />
       <a href="wallpapers/Mirrored%20Cute%20Dinosaur%20Crowd.png">Full Res (PNG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/monster.jpg">
         <img src="previews/monster.webp" alt="monster" width="260" loading="lazy" />
@@ -246,6 +262,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 258.8 KB</sub><br />
       <a href="wallpapers/monster.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Neon%20Dragon%20Skeleton%20Museum.png">
         <img src="previews/Neon%20Dragon%20Skeleton%20Museum.webp" alt="Neon Dragon Skeleton Museum" width="260" loading="lazy" />
@@ -262,8 +280,6 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1672×941 • 1.67 MB</sub><br />
       <a href="wallpapers/Neon%20Trench%20Serpent%20Encounter.png">Full Res (PNG)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/night%20life.jpg">
         <img src="previews/night%20life.webp" alt="night life" width="260" loading="lazy" />
@@ -272,6 +288,8 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 189.9 KB</sub><br />
       <a href="wallpapers/night%20life.jpg">Full Res (JPG)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Offline%20Dinosaur%20Survival%20Screen.png">
         <img src="previews/Offline%20Dinosaur%20Survival%20Screen.webp" alt="Offline Dinosaur Survival Screen" width="260" loading="lazy" />
@@ -279,6 +297,14 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <strong>Offline Dinosaur Survival Screen</strong><br />
       <sub>General • 1672×941 • 944.1 KB</sub><br />
       <a href="wallpapers/Offline%20Dinosaur%20Survival%20Screen.png">Full Res (PNG)</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="wallpapers/Ominous%20Owl%20in%20the%20Blue%20Cavern.png">
+        <img src="previews/Ominous%20Owl%20in%20the%20Blue%20Cavern.webp" alt="Ominous Owl in the Blue Cavern" width="260" loading="lazy" />
+      </a><br />
+      <strong>Ominous Owl in the Blue Cavern</strong><br />
+      <sub>General • 1672×941 • 1.57 MB</sub><br />
+      <a href="wallpapers/Ominous%20Owl%20in%20the%20Blue%20Cavern.png">Full Res (PNG)</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="wallpapers/Pixel%20Jaeger_%20Gipsy%20Danger.png">
@@ -384,7 +410,14 @@ Personal wallpaper collection with automatic, fast-loading WebP previews.
       <sub>General • 1280×720 • 526.8 KB</sub><br />
       <a href="wallpapers/umberion.jpg">Full Res (JPG)</a>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <a href="wallpapers/Vines%20Overtake%20the%20Retro%20Computer.png">
+        <img src="previews/Vines%20Overtake%20the%20Retro%20Computer.webp" alt="Vines Overtake the Retro Computer" width="260" loading="lazy" />
+      </a><br />
+      <strong>Vines Overtake the Retro Computer</strong><br />
+      <sub>General • 1672×941 • 1.03 MB</sub><br />
+      <a href="wallpapers/Vines%20Overtake%20the%20Retro%20Computer.png">Full Res (PNG)</a>
+    </td>
   </tr>
 </table>
 <!-- WALLPAPER_GALLERY_END -->

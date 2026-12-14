@@ -1,6 +1,6 @@
 {
   "title": "BB Wallpaper Shop",
-  "count": 41,
+  "count": 45,
   "categories": [
     "General"
   ],
@@ -108,6 +108,19 @@
       "size_human": "282.3 KB",
       "preview_bytes": 27268,
       "format": "JPG"
+    },
+    {
+      "name": "Cursed Venom Apple Carton",
+      "filename": "Cursed Venom Apple Carton.png",
+      "category": "General",
+      "path": "wallpapers/Cursed Venom Apple Carton.png",
+      "preview": "previews/Cursed Venom Apple Carton.webp",
+      "width": 1448,
+      "height": 1086,
+      "size_bytes": 1476115,
+      "size_human": "1.41 MB",
+      "preview_bytes": 27014,
+      "format": "PNG"
     },
     {
       "name": "death dear",
@@ -292,6 +305,19 @@
       "format": "JPG"
     },
     {
+      "name": "Mechanical Sanctuary Companions",
+      "filename": "Mechanical Sanctuary Companions.png",
+      "category": "General",
+      "path": "wallpapers/Mechanical Sanctuary Companions.png",
+      "preview": "previews/Mechanical Sanctuary Companions.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 2175551,
+      "size_human": "2.07 MB",
+      "preview_bytes": 25982,
+      "format": "PNG"
+    },
+    {
       "name": "mimi",
       "filename": "mimi.jpg",
       "category": "General",
@@ -380,6 +406,19 @@
       "size_bytes": 966755,
       "size_human": "944.1 KB",
       "preview_bytes": 20892,
+      "format": "PNG"
+    },
+    {
+      "name": "Ominous Owl in the Blue Cavern",
+      "filename": "Ominous Owl in the Blue Cavern.png",
+      "category": "General",
+      "path": "wallpapers/Ominous Owl in the Blue Cavern.png",
+      "preview": "previews/Ominous Owl in the Blue Cavern.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1646647,
+      "size_human": "1.57 MB",
+      "preview_bytes": 19664,
       "format": "PNG"
     },
     {
@@ -537,6 +576,19 @@
       "size_human": "526.8 KB",
       "preview_bytes": 56506,
       "format": "JPG"
+    },
+    {
+      "name": "Vines Overtake the Retro Computer",
+      "filename": "Vines Overtake the Retro Computer.png",
+      "category": "General",
+      "path": "wallpapers/Vines Overtake the Retro Computer.png",
+      "preview": "previews/Vines Overtake the Retro Computer.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1075210,
+      "size_human": "1.03 MB",
+      "preview_bytes": 17316,
+      "format": "PNG"
     }
   ]
 }
