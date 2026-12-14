@@ -1,10 +1,23 @@
 {
   "title": "BB Wallpaper Shop",
-  "count": 45,
+  "count": 50,
   "categories": [
     "General"
   ],
   "wallpapers": [
+    {
+      "name": "Abyssal Pixel Ruins and Bubbles",
+      "filename": "Abyssal Pixel Ruins and Bubbles.png",
+      "category": "General",
+      "path": "wallpapers/Abyssal Pixel Ruins and Bubbles.png",
+      "preview": "previews/Abyssal Pixel Ruins and Bubbles.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1727606,
+      "size_human": "1.65 MB",
+      "preview_bytes": 31388,
+      "format": "PNG"
+    },
     {
       "name": "atume acat",
       "filename": "atume acat.jpg",
@@ -357,6 +370,32 @@
       "format": "JPG"
     },
     {
+      "name": "Moonlit Voxel Bunny Street",
+      "filename": "Moonlit Voxel Bunny Street.png",
+      "category": "General",
+      "path": "wallpapers/Moonlit Voxel Bunny Street.png",
+      "preview": "previews/Moonlit Voxel Bunny Street.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1775740,
+      "size_human": "1.69 MB",
+      "preview_bytes": 14534,
+      "format": "PNG"
+    },
+    {
+      "name": "Neon Cat Potion Pixel Art",
+      "filename": "Neon Cat Potion Pixel Art.png",
+      "category": "General",
+      "path": "wallpapers/Neon Cat Potion Pixel Art.png",
+      "preview": "previews/Neon Cat Potion Pixel Art.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1468535,
+      "size_human": "1.40 MB",
+      "preview_bytes": 26534,
+      "format": "PNG"
+    },
+    {
       "name": "Neon Dragon Skeleton Museum",
       "filename": "Neon Dragon Skeleton Museum.png",
       "category": "General",
@@ -578,6 +617,19 @@
       "format": "JPG"
     },
     {
+      "name": "Vampire Juice Gothic Carton",
+      "filename": "Vampire Juice Gothic Carton.png",
+      "category": "General",
+      "path": "wallpapers/Vampire Juice Gothic Carton.png",
+      "preview": "previews/Vampire Juice Gothic Carton.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 1077672,
+      "size_human": "1.03 MB",
+      "preview_bytes": 18526,
+      "format": "PNG"
+    },
+    {
       "name": "Vines Overtake the Retro Computer",
       "filename": "Vines Overtake the Retro Computer.png",
       "category": "General",
@@ -588,6 +640,19 @@
       "size_bytes": 1075210,
       "size_human": "1.03 MB",
       "preview_bytes": 17316,
+      "format": "PNG"
+    },
+    {
+      "name": "Whimsical Keyboard Forest Village",
+      "filename": "Whimsical Keyboard Forest Village.png",
+      "category": "General",
+      "path": "wallpapers/Whimsical Keyboard Forest Village.png",
+      "preview": "previews/Whimsical Keyboard Forest Village.webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 2405804,
+      "size_human": "2.29 MB",
+      "preview_bytes": 68048,
       "format": "PNG"
     }
   ]
